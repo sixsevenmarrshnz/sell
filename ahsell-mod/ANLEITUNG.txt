@@ -1,0 +1,11 @@
+JAR BAUEN (ohne Installation, über GitHub)
+1. Auf github.com ein neues Repository anlegen.
+2. ZIP entpacken und den gesamten Inhalt hochladen (inklusive Ordner .github).
+3. Tab "Actions" -> Lauf "build" öffnen -> unten "ahsell-mod" herunterladen.
+
+ODER am PC: JDK 21 und Gradle 8.10 installieren, im Ordner "gradle build".
+Die Datei liegt dann in build/libs/.
+
+INSTALLIEREN
+Fabric Loader für 1.21.1 installieren, dann ahsell-1.0.0.jar und Fabric API
+in den Ordner .minecraft/mods legen.
